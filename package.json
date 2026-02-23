@@ -1,0 +1,27 @@
+{
+  "name": "deltahash-bot",
+  "version": "1.0.0",
+  "description": "DeltaHash Mining Bot - Automated mining with multi-account support",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "clear-log": "node index.js --clear-log",
+    "check-log": "node index.js --check-log",
+    "clear-data": "node index.js --clear-data",
+    "check-data": "node index.js --check-data"
+  },
+  "keywords": [
+    "deltahash",
+    "mining",
+    "bot"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.0",
+    "figlet": "^1.8.0",
+    "got-scraping": "^4.0.0",
+    "ws": "^8.16.0"
+  }
+}
